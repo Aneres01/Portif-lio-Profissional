@@ -1,0 +1,68 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: #f0f0f0;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+header, section, footer {
+  margin-bottom: 30px;
+}
+
+.profile-img {
+  width: 120px;
+  border-radius: 100px;
+}
+
+.linkedin {
+  display: inline-block;
+  margin-top: 10px;
+  color: #0A66C2;
+}
+
+h1 {
+  margin: 10px 0 0;
+}
+
+h2 {
+  color: #4fc3f7;
+  border-bottom: 1px solid #4fc3f7;
+  padding-bottom: 5px;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.btn {
+  background: #1f1f1f;
+  border: 1px solid #4fc3f7;
+  color: #4fc3f7;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.qrcode {
+  width: 120px;
+  margin-top: 10px;
+}
+
+.fade-in {
+  opacity: 0;
+  animation: fadeIn ease 1s forwards;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
